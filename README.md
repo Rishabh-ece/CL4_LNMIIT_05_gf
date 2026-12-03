@@ -11,7 +11,8 @@ A four-button, four-digit electronic combination lock, written in Verilog and bu
 - **Authors:** Rishabh Agrawal, Ankit Mawle (LNMIIT, Jaipur)
 - **Functional specification:** [docs/info.md](docs/info.md)
 - **Verification plan:** [docs/verification_plan.md](docs/verification_plan.md)
-
+- **Physical Verification:** [docs/CL4_Physical_Verification_Results.md](docs/CL4_Physical_Verification_Results.md)
+  
 ## What it does
 
 You enter a 4-digit code using four push buttons (digit 0 to 3, one button per digit). The default code is **2 → 1 → 3 → 0**.
